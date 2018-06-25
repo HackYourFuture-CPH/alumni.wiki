@@ -69,7 +69,7 @@ The book is written around c++, but you can read it too if you know javaScript. 
 
 ##  **People who understand the basic concepts of programming well. (especially the ones related to the position)**
 
-Hava a look [at our curriculum](https://github.com/HackYourFuture/curriculum), and make sure you understand all concepts well. If you don't understand some concepts, look at the resources in the curriculum, or ask us for help on slack! 
+Hava a look [at our curriculum](https://github.com/HackYourFuture-CPH/curriculum), and make sure you understand all concepts well. If you don't understand some concepts, look at the resources in the curriculum, or ask us for help on slack! 
 
 ## **People who don't bullshit when they don't know the answer to a question**
 

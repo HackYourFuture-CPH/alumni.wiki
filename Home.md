@@ -4,7 +4,7 @@ Welcome to the Copenhagen Alumni Wiki, the place where you find all the tools th
 
 * List of [8 key crucial things](https://github.com/HackYourFuture-CPH/alumni/wiki/What-employers-look-for-in-a-junior-developer) employers look for in a junior-developer
 
-* [List on how you can see if you fulfil the requirements](https://github.com/HackYourFuture-CPH/alumni/wiki/Do-I-have-what-it-takes-to-become-a-junior-developer?.), and great recourses on how to improve on these points. **(READ THIS ONE!)**
+* [List on how you can see if you fulfil the requirements](https://github.com/HackYourFuture-CPH/alumni/wiki/Do-I-have-what-it-takes-to-become-a-junior-developer-%3F.), and great recourses on how to improve on these points. **(READ THIS ONE!)**
 
 **Optimize your CV**
 

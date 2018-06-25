@@ -15,7 +15,7 @@ Make sure to write what the project was about (shortly) and what your role was i
 
 7. Mention the programming languages and tools you are comfortable with. Be prepared to tell about how you’ve used these technologies, and how comfortable you are in implementing them 
 
-8. For inspiration have a look at [our cv template](https://github.com/HackYourFuture-CPH/alumni/blob/master/cv_samples/cool-cv-sample.jpg), feel free to use it.
+8. For inspiration have a look at [our cv template](https://github.com/HackYourFuture-CPH/alumni/blob/master/cv_samples/web-dev-CV-sample.png), feel free to use it.
 
 Also consider using a hosting your cv as a webpage, also there are [templates](https://github.com/xriley/Orbit-Theme) for this: 
 

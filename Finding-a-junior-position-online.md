@@ -13,7 +13,6 @@ https://thehub.dk/ is also a website where only startups post their job-position
 https://www.startus.cc/ works very similar and has quite a few jobs available throughout the country.
  
 
-If you want any feedback on your application letters please send your emails to me(Gijs), I’d be glad to give feedback. You can also contact Tim who’s a HR professional, who can give you feedback on your CV or letter. (tim.janisch@gmail.com
 
 
 Good luck! 

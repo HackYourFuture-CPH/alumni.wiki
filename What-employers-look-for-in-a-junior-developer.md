@@ -9,7 +9,7 @@
 * People who understand the basic concepts of programming well. (especially the ones related to the position)
 * People who don't bullshit when they don't know the answer to a question
 
-How do you test if you have (most) of these skills? Go to our elaborate [Do I have what it takes to become a junior-developer page. ](https://github.com/HackYourFuture/alumni/wiki/Do-I-have-what-it-takes-to-become-a-junior-developer-page.)
+How do you test if you have (most) of these skills? Go to our elaborate [Do I have what it takes to become a junior-developer page. ](https://github.com/HackYourFuture-CPH/alumni/wiki/Do-I-have-what-it-takes-to-become-a-junior-developer-%3F)
 
 If you fulfil (almost all of) these points, you should go apply for jobs. You have the skills, but now you need to convince your employer that you have these skills.  Go to step 1. [writing your CV. ](https://github.com/HackYourFuture/alumni/wiki#optimize-your-cv)
 

@@ -25,7 +25,7 @@ Welcome to the Copenhagen Alumni Wiki, the place where you find all the tools th
 *  [What to ask an employer](http://www.lifehack.org/articles/technology/10-questions-to-ask-in-an-interview-for-developers.html)
 
 ## **Testing your skills (am I good enough)**
-*  [what skills do I need as a intern or junior developer ?](https://github.com/HackYourFuture-CPH/alumni/wiki/What-skills-do-I-need-as-a-intern-or-junior-developer-%3F)
+*  [what skills do I need as a intern or junior developer ?](https://github.com/HackYourFuture-CPH/alumni/wiki/What-employers-look-for-in-a-junior-developer)
 
 ** Improving your skills**
 

@@ -1,4 +1,3 @@
-#  **Fifty Standard Non-technical Interview Questions**
 
 Following are fifty of the most common interview questions. It's very likely quite a few of these questions will be asked in your interview. Don't just read these questions—practice, sit down with a friend, a significant other, or your roommate and go through  the questions and answer them and try to improve your answers. For examples of good answers look [here](http://catherinescareercorner.com/2009/03/26/50-interview-questions-why-they-are-asked-and-how-to-answer/). 
 

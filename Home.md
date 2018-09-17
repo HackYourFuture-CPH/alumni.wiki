@@ -27,7 +27,7 @@ Welcome to the Copenhagen Alumni Wiki, the place where you find all the tools th
 ## **Testing your skills (am I good enough)**
 *  [what skills do I need as a intern or junior developer ?](https://github.com/HackYourFuture-CPH/alumni/wiki/What-employers-look-for-in-a-junior-developer)
 
-** Improving your skills**
+**Improving your skills**
 
 *  How can I improve my skills efficiently?
    [great sources on learning more complicated programming concepts](https://github.com/jwasham/coding-interview-university)

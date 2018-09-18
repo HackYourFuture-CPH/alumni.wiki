@@ -1,5 +1,5 @@
-The core requirements (generally) to get hired as a junior developer we've listed below. 
-Below every requirement we make recommendations on how you can improve in this regard. 
+We've listed the core requirements (generally) to get hired as a junior developer below. 
+For every requirement we make some recommendations about how you can improve in this regard. 
 
 ## **People who are able (and willing) to learn new things quickly and independently**
 

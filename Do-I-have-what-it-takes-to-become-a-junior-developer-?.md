@@ -39,15 +39,20 @@ Reddit:
 * https://www.reddit.com/r/programming/
 * https://www.reddit.com/r/learnprogramming/
 
-Tech conferences in Copenhagen:
-* [Cold Front Conference](https://2018.coldfront.co/)
-* [TechBBQ](https://www.techbbq.dk/)
-* [GoTo conference](https://gotocph.com/)
+## **People who take part in the community and know how to network**
+
+Not everyone likes to talk to strangers or small talk with other developers, but keep in mind that 80% of all jobs in Denmark (and most places in the world) are found through personal and professional networks - only 20% of jobs get filled from regular applications. So it's important to get to know the developer community!
 
 Meetups in Copenhagen:
 * [CopenhagenJS](http://copenhagenjs.dk/) 🙋‍♂️ Kevin
 * [Copenhagen Node.js](https://www.meetup.com/cph-node/) 🙋‍♂️ Emil
 * [ngCopenhagen](https://www.meetup.com/ngCopenhagen/) About Angular.js mostly 🙋 Sherry 
+
+Tech conferences in Copenhagen:
+* [Cold Front Conference](https://2018.coldfront.co/)
+* [TechBBQ](https://www.techbbq.dk/)
+* [GoTo conference](https://gotocph.com/)
+
 
 ## **People who can collaborate well in a team**
 

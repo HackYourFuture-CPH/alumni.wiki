@@ -37,7 +37,7 @@ Welcome to the Copenhagen Alumni Wiki, the place where you find all the tools th
 
 10. What salary is normal for a junior developer/intern?
 11. What rights do I have as an employee?
-* Can i get my uitkering when I leave the company?
+12. What kind of internships do I qualify for with my residence status?
 
 ## Bonus: Finding job opportunities online
 

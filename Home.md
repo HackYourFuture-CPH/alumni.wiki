@@ -8,8 +8,11 @@ Welcome to the Copenhagen Alumni Wiki, the place where you find all the tools th
 
 **Optimize your CV**
 
+* Remember Kevin's talk about writing a CV? Watch it again here: [https://youtu.be/RfteYHs0io4](https://youtu.be/RfteYHs0io4)
+
 * [The guide to writing your first CV as a developer](https://github.com/HackYourFuture-CPH/alumni/wiki/Writing-your-first-CV-for-your-first-developer-job)
-  *  CV templates [1](https://github.com/HackYourFuture-CPH/alumni/blob/master/cv_samples/web-dev-CV-sample.png) [2](https://github.com/xriley/Orbit-Theme)
+
+*  CV templates [1](https://github.com/HackYourFuture-CPH/alumni/blob/master/cv_samples/web-dev-CV-sample.png) [2](https://github.com/xriley/Orbit-Theme)
 
 *  Optimizing your Linkedin
 

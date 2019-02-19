@@ -1,5 +1,18 @@
 Welcome to the Copenhagen Alumni Wiki, the place where you find all the tools that can help you find work as a starting developer. If you follow every step, your chances of finding a job should increase significantly! 
 
+## First things first
+
+* What can HackYourFuture help you with? 
+We want to support all graduates in their job hunt, but we also need you to be very active yourself. Keep joining on Sundays to participate in alumni-classes and exchange knowledge and experiences about your job hunt with fellow alumni!
+
+* After I finish HYF, what should I do? 
+Make sure your CV and GitHub portfolio reflect your skills. 
+Mentors and HYF staff can help with this, but you will also find plenty of resources below.
+
+* Keep learning and improving
+The learning doesn't end with the HackYourFuture course - you should always strive to learn more and new things.
+Get started by checking out some books and courses, for example [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS) or [Understand JavaScript](https://www.udemy.com/understand-javascript/) (paid Udemy course)
+
 ## What companies look for in a junior-developer
 
 * List of [8 key crucial things](https://github.com/HackYourFuture-CPH/alumni/wiki/What-employers-look-for-in-a-junior-developer) employers look for in a junior-developer

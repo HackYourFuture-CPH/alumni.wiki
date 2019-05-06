@@ -21,15 +21,15 @@ Get started by checking out some books and courses, for example [You Don't Know 
 
 **Optimize your CV**
 
+*  CV templates: We have an agreement with **NovoResumé** who kindly offer premium accounts to all HYF students who would like one (Ask Christopher about details). You can find a lot of easy-to-use templates here: [NovoResumé](https://novoresume.com/)
+
 * Remember Kevin's talk about writing a CV? Watch it again here: [https://youtu.be/RfteYHs0io4](https://youtu.be/RfteYHs0io4)
 
 * [The guide to writing your first CV as a developer](https://github.com/HackYourFuture-CPH/alumni/wiki/Writing-your-first-CV-for-your-first-developer-job)
 
-*  CV templates [NovoResumé](https://novoresume.com/)
-
 **Optimize your GitHub portfolio**
 
-* Radoslaw wrote a really great note about this [here]()
+* Radoslaw wrote a really great note about this [here](https://github.com/HackYourFuture-CPH/alumni/wiki/Optimizing-your-GitHub-portfolio)
 
 **Optimize your Linkedin**
 

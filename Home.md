@@ -25,9 +25,13 @@ Get started by checking out some books and courses, for example [You Don't Know 
 
 * [The guide to writing your first CV as a developer](https://github.com/HackYourFuture-CPH/alumni/wiki/Writing-your-first-CV-for-your-first-developer-job)
 
-*  CV templates [1](https://github.com/HackYourFuture-CPH/alumni/blob/master/cv_samples/web-dev-CV-sample.png) [2](https://github.com/xriley/Orbit-Theme)
+*  CV templates [NovoResumé](https://novoresume.com/)
 
-*  Optimizing your Linkedin
+**Optimize your GitHub portfolio**
+
+* Radoslaw wrote a really great note about this [here]()
+
+**Optimize your Linkedin**
 
 ## **What to prepare for a job interview?**
 

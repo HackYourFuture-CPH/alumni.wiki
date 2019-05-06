@@ -1,0 +1,13 @@
+By Radoslaw:
+
+Recruiters usually don't have a lot to time to look into each and every project on GitHub, they will usually look only on a few of them - and that's why it is *very* important to help them find the best projects you have!
+
+1. The thing recruiters looks the most for are *complete projects* that you've done, e.g. complete web app, be it React, or even pure HTML+CSS(+JS). Because you can have a lot of different repos on your GitHub, you must make it easy to find the good ones - the good way to do so is use GitHub "Pinned Repository" function (https://help.github.com/en/articles/pinning-items-to-your-profile). This way the project you want to show are exposed and easy to find.
+
+2. Inside your repositories, it is also *really important* to make a good use of `README.md` file - It is the file that will be displayed first when you open a repository. In there you should write a few important things, to allow better understanding of your project and show that you can work in organized way:
+- *What the project is about* - Can be even something as simple as "This is a website project of online To Do list - allows you to create new ToDos, mark them as completed and remove them. All items are stored locally in the browser Local Storage, so they will persist even if you restart your browser!". This can give recruiter an overview at what she is looking at, and shows that you had a clear goal (requirement) to achieve and you did it.
+- *Link to live version* - This is very important, and in times when you can deploy your work easily and for free (GitHub Pages, Heroku) there is no excuse to not do that! This makes it much more likely that the recruiter will actually see your web project at work - If she needs to clone the repo, install the dependencies, and run the repo, she will much less likely do that - remember, they have very limited time! This allows for quick preview of your work, and shows that you can bring your project from start to the end (depolyment) - very important characteristic!
+
+Those 2 points are the most important ones. There are also some other, nice-to-have things to do, like:
+- Write in your project's `README.md` about what technologies did you use, what problems did you occur when working on your project and how did you solve them,
+- Make your GitHub profile looking nice - write a short description about yourself, include a photo that looks similar/the same to the photo in your CV - this way recruiter may remember your face when seeing good GitHub repo, and will remember it when seeing your CV later on

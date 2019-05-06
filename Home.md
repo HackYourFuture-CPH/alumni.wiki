@@ -13,6 +13,8 @@ Mentors and HYF staff can help with this, but you will also find plenty of resou
 The learning doesn't end with the HackYourFuture course - you should always strive to learn more and new things.
 Get started by checking out some books and courses, for example [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS) or [Understand JavaScript](https://www.udemy.com/understand-javascript/) (paid Udemy course)
 
+Also remember that you can *continue to come to HYF* and spend the Sundays there with the staff and other alumnis and mentors - you can also help out as a mentor! Give back to the community by supporting the newer students and get better yourself in the process! Or simply spar about the job hunt and experiences with other alumni.
+
 ## What companies look for in a junior-developer
 
 * List of [8 key crucial things](https://github.com/HackYourFuture-CPH/alumni/wiki/What-employers-look-for-in-a-junior-developer) employers look for in a junior-developer

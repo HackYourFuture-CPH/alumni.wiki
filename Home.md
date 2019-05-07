@@ -35,6 +35,8 @@ Also remember that you can *continue to come to HYF* and spend the Sundays there
 
 **Optimize your Linkedin**
 
+* Københavns Erhvervshus/ International House Copenhagen hosts regular events about how to optimise your Linkedin profile. Keep your eyes open for those events if you want hands-on help!
+
 ## **What to prepare for a job interview?**
 
 *  The interview
